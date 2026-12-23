@@ -3,7 +3,7 @@
 
 package:
   name: r-dina
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 697b265b2c1559f26ce098c421524fc62d57b0dfe334afe91dffea3daced1dd2
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
